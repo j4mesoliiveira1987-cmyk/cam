@@ -1,0 +1,6 @@
+{
+  "name": "SIM Next Lite",
+  "description": "Sistema leve de monitoramento CFTV e reprodução instantânea de gravações sem travamentos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
